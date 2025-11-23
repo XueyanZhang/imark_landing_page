@@ -1,0 +1,52 @@
+---
+import { Bookmark } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
+---
+
+<header
+    class="sticky top-0 z-20 bg-white/90 dark:bg-midnight-950/90 backdrop-blur-md shadow-sm border-b border-slate-100 dark:border-slate-800 transition-colors duration-300"
+>
+    <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center"
+    >
+        <div
+            class="text-2xl font-bold text-indigo-700 dark:text-indigo-400 flex items-center transition-colors"
+        >
+            <Bookmark
+                className="w-6 h-6 mr-2 text-indigo-500 dark:text-indigo-400"
+            />
+            iMark
+        </div>
+
+        <div class="flex items-center space-x-4">
+            <nav
+                class="hidden md:flex space-x-8 text-sm font-medium text-slate-700 dark:text-slate-300"
+            >
+                <a
+                    href="#features"
+                    class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+                    >Features</a
+                >
+                <a
+                    href="#pricing"
+                    class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+                    >Pricing</a
+                >
+                <a
+                    href="#faq"
+                    class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
+                    >FAQ</a
+                >
+            </nav>
+
+            <ThemeToggle client:load />
+
+            <a
+                href="#"
+                class="px-5 py-2 bg-indigo-600 text-white text-sm font-semibold rounded-lg hover:bg-indigo-700 dark:bg-indigo-600 dark:hover:bg-indigo-500 transition duration-300"
+            >
+                Install Free
+            </a>
+        </div>
+    </div>
+</header>

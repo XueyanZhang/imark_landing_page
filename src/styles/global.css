@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Inter:wght@100..900&family=Playfair+Display:wght@700&family=Roboto+Mono:wght@700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 dark:bg-midnight-950 dark:text-slate-100 transition-colors duration-300;
+  }
+}
+
+@layer components {
+  .brand-primary {
+    @apply bg-indigo-600;
+  }
+
+  .text-brand-primary {
+    @apply text-indigo-600 dark:text-indigo-400;
+  }
+
+  .cta-button {
+    @apply transition-all duration-300;
+    box-shadow: 0 4px 15px rgba(79, 70, 229, 0.4);
+  }
+
+  .dark .cta-button {
+    box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+  }
+
+  .cta-button:hover {
+    @apply -translate-y-0.5;
+    box-shadow: 0 6px 20px rgba(79, 70, 229, 0.6);
+  }
+
+  .dark .cta-button:hover {
+    box-shadow: 0 6px 25px rgba(99, 102, 241, 0.5);
+  }
+
+  .pain-card-shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .dark .pain-card-shadow {
+    box-shadow: 0 0 0 1px rgba(30, 41, 59, 0.5), 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
